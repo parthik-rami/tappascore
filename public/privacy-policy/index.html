@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Privacy Policy – TappaScore</title>
+    <meta name="description" content="TappaScore Privacy Policy explaining browser localStorage, match sync to MongoDB, public live match links, optional reviews, third-party services, and data removal." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Parthik Rami" />
+    <link rel="canonical" href="https://tappascore.vercel.app/privacy-policy/" />
+    <link rel="icon" type="image/png" href="/icons/favicon.png" />
+    <meta name="theme-color" content="#0B0B0B" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TappaScore" />
+    <meta property="og:title" content="Privacy Policy – TappaScore" />
+    <meta property="og:description" content="How TappaScore stores match data locally, syncs shareable live scores, handles optional reviews, and lets you remove your data." />
+    <meta property="og:url" content="https://tappascore.vercel.app/privacy-policy/" />
+    <meta property="og:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Privacy Policy – TappaScore" />
+    <meta name="twitter:description" content="How TappaScore stores match data locally, syncs shareable live scores, handles optional reviews, and lets you remove your data." />
+    <meta name="twitter:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; background: #0B0B0B; color: #F5F5F0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
+      a { color: #00E676; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      header { position: sticky; top: 0; z-index: 20; background: rgba(11,11,11,0.96); border-bottom: 1px solid #1F1F1F; }
+      .header-inner { max-width: 960px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { display: flex; align-items: center; gap: 10px; color: #F5F5F0; font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 1.125rem; letter-spacing: 0.02em; }
+      .brand:hover { text-decoration: none; }
+      .brand img { width: 34px; height: 34px; border-radius: 4px; border: 1px solid #292929; }
+      .brand span { color: #00E676; }
+      .back-btn { font-size: 0.85rem; font-weight: 600; padding: 7px 14px; border: 1px solid #292929; border-radius: 6px; color: #F5F5F0; background: #141414; white-space: nowrap; }
+      .back-btn:hover { border-color: #00E676; color: #00E676; text-decoration: none; }
+      main { flex: 1; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+      .eyebrow { color: #00E676; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 8px; }
+      h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 12px; font-weight: 800; }
+      .meta { font-size: 0.88rem; color: #9CA3AF; margin-bottom: 24px; }
+      h2 { font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin: 32px 0 10px; color: #FFFFFF; border-left: 3px solid #00E676; padding-left: 12px; }
+      p { color: #D4D4D8; margin: 0 0 16px; }
+      ul { color: #D4D4D8; padding-left: 22px; margin: 0 0 18px; }
+      li { margin-bottom: 8px; }
+      code { background: #171717; border: 1px solid #292929; padding: 1px 6px; border-radius: 4px; font-size: 0.88em; color: #00E676; }
+      .note { background: #111111; border: 1px solid #242424; border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+      footer { border-top: 1px solid #1F1F1F; background: #0B0B0B; padding: 24px 20px; text-align: center; font-size: 0.82rem; color: #9CA3AF; }
+      .footer-inner { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+      .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+      .footer-links a { color: #9CA3AF; }
+      .footer-links a:hover { color: #00E676; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <a href="/" class="brand">
+          <img src="/icons/tappascore-192.png" alt="TappaScore logo" />
+          TAPPA<span>SCORE</span>
+        </a>
+        <a href="/" class="back-btn">Open Scorer</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="eyebrow">Legal &amp; Privacy</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: December 23, 2026 • Website: https://tappascore.vercel.app • Operated by Parthik Rami</p>
+
+      <p>
+        This Privacy Policy explains how TappaScore handles information when you visit and use the website. It reflects the actual behavior of the current application.
+      </p>
+
+      <h2>1. No Account or Payment Required</h2>
+      <p>
+        The public TappaScore website opens directly to the Dashboard. You do not need to create an account, enter a password, or sign in to create or score cricket matches. TappaScore does not process payments or ask for billing details.
+      </p>
+
+      <h2>2. Browser Local Storage</h2>
+      <p>
+        TappaScore saves match progress and user preferences directly in your browser using <code>localStorage</code> so your match remains available if you refresh the page or briefly lose connectivity. The keys used by the public app are:
+      </p>
+      <ul>
+        <li><code>cricketscore_current_match</code> – your currently active match state.</li>
+        <li><code>cricketscore_matches_history</code> – matches saved in your local Match Archive.</li>
+        <li><code>cricketscore_settings</code> – your scoring preferences (such as sound effects and undo confirmation).</li>
+        <li><code>tappascore_pwa_dismissed</code> – the timestamp when you dismissed the "Install TappaScore" banner so it stays hidden for 7 days.</li>
+        <li><code>tappascore_demo_cleaned_v1</code> – a one-time flag used to clear legacy sample match records from local storage.</li>
+      </ul>
+      <p>
+        You may also see legacy code references to <code>tappascore_auth_user</code>; the public scoring interface does not prompt for login or create that entry.
+      </p>
+
+      <h2>3. Match Data Synced to Our Server &amp; Live Sharing</h2>
+      <p>
+        When you start or update a match, TappaScore automatically sends the match record in the background to its backend API (<code>POST /api/matches/sync</code>), where it is stored in a MongoDB database. This enables shareable live scoreboards and real-time updates through Socket.IO.
+      </p>
+      <p>A synced match record can include the information you enter or generate while scoring:</p>
+      <ul>
+        <li>Match name, match type (e.g., T5, T10, T20, Custom), number of overs, and generated match ID / numeric share ID.</li>
+        <li>Team names, player names, optional jersey numbers, and captain designations.</li>
+        <li>Toss winner, toss decision, innings data, ball-by-ball deliveries, extras, wickets, audit log entries, match status, winner, win margin, and player of the match selection.</li>
+      </ul>
+      <div class="note">
+        <strong>Important:</strong> Any match synced to the server can be viewed in read-only mode by anyone who has that match's ID or shareable live match link. Please do not enter sensitive personal details (such as phone numbers, home addresses, or private identification numbers) into match, team, or player name fields.
+      </div>
+
+      <h2>4. Optional Reviews on Match Summary</h2>
+      <p>
+        On the Match Summary screen, visitors have the option to submit feedback through the reviews section. If you choose to submit a review, the app sends your <strong>name</strong>, <strong>email address</strong>, <strong>star rating</strong>, optional <strong>comment</strong>, and the related match ID to the backend API so reviews can be displayed publicly and duplicate submissions by the same email address can be prevented. Your review name, rating, and comment may appear publicly alongside other reviews.
+      </p>
+
+      <h2>5. Cookies, Analytics &amp; Advertising</h2>
+      <ul>
+        <li><strong>Cookies:</strong> The TappaScore frontend application does not set first-party tracking cookies directly.</li>
+        <li><strong>Analytics:</strong> TappaScore does not currently run third-party web analytics scripts (such as Google Analytics).</li>
+        <li><strong>Advertising:</strong> TappaScore does not currently display advertisements or load Google AdSense scripts.</li>
+      </ul>
+      <p>
+        If advertising (such as Google AdSense) or analytics tools are introduced in the future, this Privacy Policy will be updated before those services are enabled to explain any cookies, ad personalization options, and consent controls.
+      </p>
+
+      <h2>6. Third-Party Services &amp; Infrastructure</h2>
+      <p>When you use TappaScore, your browser connects to standard infrastructure and asset providers that may process technical request information (such as IP address, browser type, and timestamps) as part of normal web delivery:</p>
+      <ul>
+        <li><strong>Vercel</strong> – hosts and serves the frontend web application and static pages.</li>
+        <li><strong>Backend API &amp; Socket.IO host</strong> – processes match synchronization, public live match lookups, and review requests.</li>
+        <li><strong>MongoDB Atlas</strong> – stores synced match records and submitted reviews.</li>
+        <li><strong>Google Fonts</strong> – delivers the <code>Inter</code> and <code>Outfit</code> web fonts loaded by the browser.</li>
+      </ul>
+      <p>
+        Scoring sound effects are generated locally inside your browser using the Web Audio API; no external audio files are downloaded.
+      </p>
+
+      <h2>7. Service Worker (PWA)</h2>
+      <p>
+        TappaScore registers a service worker so the interface loads reliably and can be installed as a Progressive Web App. API requests (<code>/api/*</code>) and live Socket.IO connections (<code>/socket.io/*</code>) are configured as network-only and are not cached by the service worker.
+      </p>
+
+      <h2>8. Deleting Your Data</h2>
+      <ul>
+        <li><strong>On your device:</strong> Open <strong>Settings → Reset Storage</strong> inside TappaScore to clear your saved active match, Match Archive, and preferences from <code>localStorage</code>. You can also clear site data in your browser settings.</li>
+        <li><strong>On the server:</strong> Resetting local browser storage does not automatically delete match records already synced to the database or reviews you submitted. To request deletion of a synced match record or review, email <a href="mailto:tappascore@gmail.com">tappascore@gmail.com</a> with the match ID or the email address associated with the review.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        This Privacy Policy may be updated when new features, services, or legal requirements apply. Any revisions will be posted on this page with an updated date.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or your data, contact Parthik Rami at <a href="mailto:tappascore@gmail.com">tappascore@gmail.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/how-to-use/">How to Use</a>
+          <a href="/cricket-scoring-guide/">Scoring Guide</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </div>
+        <div>© 2026 TappaScore • Created by Parthik Rami</div>
+      </div>
+    </footer>
+  </body>
+</html>

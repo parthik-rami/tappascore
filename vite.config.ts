@@ -45,8 +45,22 @@ export default defineConfig({
         clientsClaim: true,
         cleanupOutdatedCaches: true,
         // CRITICAL SERVICE WORKER SAFETY RULES:
-        // Do NOT cache or intercept API, Socket.IO, or backend traffic
-        navigateFallbackDenylist: [/^\/api\//, /^\/socket.io\//],
+        // Do NOT cache or intercept API, Socket.IO, backend traffic, SEO files, or static informational pages
+        navigateFallbackDenylist: [
+          /^\/api\//,
+          /^\/socket.io\//,
+          /^\/robots\.txt$/,
+          /^\/sitemap\.xml$/,
+          /^\/ads\.txt$/,
+          /^\/about(\/|$)/,
+          /^\/contact(\/|$)/,
+          /^\/privacy-policy(\/|$)/,
+          /^\/terms(\/|$)/,
+          /^\/disclaimer(\/|$)/,
+          /^\/how-to-use(\/|$)/,
+          /^\/cricket-scoring-guide(\/|$)/,
+          /^\/faq(\/|$)/,
+        ],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.startsWith('/api') || url.pathname.startsWith('/socket.io'),

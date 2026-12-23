@@ -335,6 +335,16 @@ export const App: React.FC = () => {
             Created by <strong className="text-slate-200 font-black tracking-wide uppercase">PARTHIK RAMI & RAJ SONI</strong>
           </div>
         </div>
+        <nav aria-label="Footer informational links" className="max-w-7xl mx-auto mt-2.5 pt-2.5 border-t border-slate-800/60 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-slate-400">
+          <a href="/about/" className="hover:text-cricket-400 transition-colors">About</a>
+          <a href="/contact/" className="hover:text-cricket-400 transition-colors">Contact</a>
+          <a href="/how-to-use/" className="hover:text-cricket-400 transition-colors">How to Use</a>
+          <a href="/cricket-scoring-guide/" className="hover:text-cricket-400 transition-colors">Scoring Guide</a>
+          <a href="/faq/" className="hover:text-cricket-400 transition-colors">FAQ</a>
+          <a href="/privacy-policy/" className="hover:text-cricket-400 transition-colors">Privacy Policy</a>
+          <a href="/terms/" className="hover:text-cricket-400 transition-colors">Terms</a>
+          <a href="/disclaimer/" className="hover:text-cricket-400 transition-colors">Disclaimer</a>
+        </nav>
       </footer>
 
       {/* Persistent Toast Notifications */}

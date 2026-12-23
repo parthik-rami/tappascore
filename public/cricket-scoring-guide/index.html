@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Cricket Scoring Guide – Extras, Overs, Run Rate &amp; Rules | TappaScore</title>
+    <meta name="description" content="Clear cricket scoring guide explaining overs notation, wides, no-balls, byes, leg-byes, run rate, strike rate, bowling economy, dismissals, and dispute-free local scoring." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Parthik Rami" />
+    <link rel="canonical" href="https://tappascore.vercel.app/cricket-scoring-guide/" />
+    <link rel="icon" type="image/png" href="/icons/favicon.png" />
+    <meta name="theme-color" content="#0B0B0B" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="TappaScore" />
+    <meta property="og:title" content="Cricket Scoring Guide – Extras, Overs, Run Rate &amp; Rules" />
+    <meta property="og:description" content="Understand cricket extras, overs notation, strike rate, economy rate, and dismissal abbreviations with simple local-match examples." />
+    <meta property="og:url" content="https://tappascore.vercel.app/cricket-scoring-guide/" />
+    <meta property="og:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Cricket Scoring Guide – Extras, Overs, Run Rate &amp; Rules" />
+    <meta name="twitter:description" content="Understand cricket extras, overs notation, strike rate, economy rate, and dismissal abbreviations with simple local-match examples." />
+    <meta name="twitter:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; background: #0B0B0B; color: #F5F5F0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
+      a { color: #00E676; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      header { position: sticky; top: 0; z-index: 20; background: rgba(11,11,11,0.96); border-bottom: 1px solid #1F1F1F; }
+      .header-inner { max-width: 960px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { display: flex; align-items: center; gap: 10px; color: #F5F5F0; font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 1.125rem; letter-spacing: 0.02em; }
+      .brand:hover { text-decoration: none; }
+      .brand img { width: 34px; height: 34px; border-radius: 4px; border: 1px solid #292929; }
+      .brand span { color: #00E676; }
+      .back-btn { font-size: 0.85rem; font-weight: 600; padding: 7px 14px; border: 1px solid #292929; border-radius: 6px; color: #F5F5F0; background: #141414; white-space: nowrap; }
+      .back-btn:hover { border-color: #00E676; color: #00E676; text-decoration: none; }
+      main { flex: 1; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+      .eyebrow { color: #00E676; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 8px; }
+      h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 16px; font-weight: 800; }
+      h2 { font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin: 32px 0 10px; color: #FFFFFF; border-left: 3px solid #00E676; padding-left: 12px; }
+      p { color: #D4D4D8; margin: 0 0 16px; }
+      ul { color: #D4D4D8; padding-left: 22px; margin: 0 0 18px; }
+      li { margin-bottom: 8px; }
+      .table-wrap { overflow-x: auto; margin: 18px 0 24px; border: 1px solid #242424; border-radius: 8px; }
+      table { width: 100%; border-collapse: collapse; font-size: 0.93rem; background: #111111; }
+      th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #222222; }
+      th { color: #00E676; font-family: 'Outfit', sans-serif; font-weight: 700; background: #161616; }
+      tr:last-child td { border-bottom: none; }
+      .formula { background: #111111; border: 1px solid #242424; border-radius: 8px; padding: 14px 18px; margin: 12px 0 18px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #00E676; font-size: 0.93rem; }
+      .cta { display: inline-block; margin-top: 12px; background: #00E676; color: #0B0B0B; font-weight: 800; padding: 11px 20px; border-radius: 6px; font-size: 0.95rem; }
+      .cta:hover { background: #00c865; text-decoration: none; }
+      footer { border-top: 1px solid #1F1F1F; background: #0B0B0B; padding: 24px 20px; text-align: center; font-size: 0.82rem; color: #9CA3AF; }
+      .footer-inner { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+      .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+      .footer-links a { color: #9CA3AF; }
+      .footer-links a:hover { color: #00E676; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <a href="/" class="brand">
+          <img src="/icons/tappascore-192.png" alt="TappaScore logo" />
+          TAPPA<span>SCORE</span>
+        </a>
+        <a href="/" class="back-btn">Open Scorer</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="eyebrow">Cricket Reference</div>
+      <h1>Cricket Scoring Guide</h1>
+      <p>
+        Accurate scoring is the backbone of a smooth cricket match. Whether you are keeping score for a Sunday 10-over league or a local tournament final, this guide covers the core rules and calculations used on TappaScore.
+      </p>
+
+      <h2>1. Overs Notation Explained</h2>
+      <p>
+        A standard cricket over contains <strong>6 legal deliveries</strong>. Cricket writes partial overs with a dot separating completed overs and legal balls bowled in the current over.
+      </p>
+      <ul>
+        <li><code>2.3 overs</code> means <strong>2 completed overs + 3 legal balls</strong> = 15 legal balls (not 2.3 in base-10 math).</li>
+        <li>After <code>2.5</code>, the next legal delivery finishes the over and displays as <code>3.0</code>.</li>
+      </ul>
+
+      <h2>2. Cricket Extras at a Glance</h2>
+      <p>Extras are runs awarded to the batting team that do not come purely off the bat on a normal legal ball. Here is how each extra is scored:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Extra Type</th>
+              <th>Counts as Legal Ball?</th>
+              <th>Counts as Ball Faced by Batter?</th>
+              <th>Typical Penalty</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Wide (WD)</strong></td>
+              <td>No (re-bowled)</td>
+              <td>No</td>
+              <td>1 extra run + any additional runs taken</td>
+            </tr>
+            <tr>
+              <td><strong>No-Ball (NB)</strong></td>
+              <td>No (re-bowled)</td>
+              <td>Yes</td>
+              <td>1 extra run + runs off the bat or extra runs</td>
+            </tr>
+            <tr>
+              <td><strong>Bye (B)</strong></td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Runs run without bat/body contact (added to extras)</td>
+            </tr>
+            <tr>
+              <td><strong>Leg-Bye (LB)</strong></td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Runs off body/pad after a genuine shot/evasion</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        In local matches, double-check agreed ground rules before the toss—some friendly games disallow leg-byes or use a single-run boundary rule for specific walls.
+      </p>
+
+      <h2>3. Key Cricket Formulas</h2>
+
+      <p><strong>Team Run Rate (CRR)</strong> — average runs scored per 6-ball over:</p>
+      <div class="formula">Run Rate = (Total Runs ÷ Legal Balls Bowled) × 6</div>
+      <p>For example, 45 runs in 5.0 overs (30 legal balls) gives a run rate of <code>(45 ÷ 30) × 6 = 9.00</code> runs per over.</p>
+
+      <p><strong>Batting Strike Rate (SR)</strong> — runs scored per 100 balls faced:</p>
+      <div class="formula">Strike Rate = (Batter Runs ÷ Balls Faced) × 100</div>
+      <p>Wides are excluded from balls faced, while no-balls are included. Scoring 24 off 16 balls gives a strike rate of <code>150.0</code>.</p>
+
+      <p><strong>Bowling Economy Rate</strong> — average runs conceded per over bowled:</p>
+      <div class="formula">Economy = (Runs Conceded ÷ Legal Balls Bowled) × 6</div>
+      <p>If a bowler concedes 18 runs in 2.0 overs (12 legal balls), their economy rate is <code>9.00</code>.</p>
+
+      <h2>4. Common Dismissal Abbreviations</h2>
+      <ul>
+        <li><code>b Bowler</code> – Bowled (the ball hits the stumps directly).</li>
+        <li><code>c Fielder b Bowler</code> – Caught (or <code>c &amp; b Bowler</code> when the bowler takes the catch).</li>
+        <li><code>lbw b Bowler</code> – Leg Before Wicket.</li>
+        <li><code>st Keeper b Bowler</code> – Stumped by the wicketkeeper.</li>
+        <li><code>run out (Fielder)</code> – Batter dismissed while attempting a run.</li>
+        <li><code>hit wicket b Bowler</code> – Batter dislodges the bails during the shot or setting off for a run.</li>
+        <li><code>retired hurt</code> – Batter leaves the crease due to injury or agreed rule.</li>
+      </ul>
+
+      <h2>5. Practical Tips to End Local Scoring Disputes</h2>
+      <ul>
+        <li><strong>Agree on rules before the first ball:</strong> Confirm overs per innings, wide/no-ball calls, and last-man batting rules at the toss.</li>
+        <li><strong>Record immediately:</strong> Log every ball as soon as the umpire signals—never wait until the end of the over to remember extras.</li>
+        <li><strong>Announce over totals:</strong> Read out the score and wickets after every over so both batters and fielders stay aligned.</li>
+        <li><strong>Share the live scoreboard link:</strong> Let players on the sidelines verify the same live score record rather than keeping separate mental counts.</li>
+      </ul>
+
+      <p>
+        Ready to put this into practice? Check the <a href="/how-to-use/">How to Use Guide</a> to start tracking your next match with TappaScore.
+      </p>
+
+      <a href="/" class="cta">Score a Match Free</a>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/how-to-use/">How to Use</a>
+          <a href="/cricket-scoring-guide/">Scoring Guide</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </div>
+        <div>© 2026 TappaScore • Created by Parthik Rami</div>
+      </div>
+    </footer>
+  </body>
+</html>

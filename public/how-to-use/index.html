@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>How to Use TappaScore – Step-by-Step Cricket Scoring Guide</title>
+    <meta name="description" content="Learn how to create a cricket match, score ball-by-ball with extras and wickets, undo mistakes, view scorecards, repeat matches, and share live scores on TappaScore." />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Parthik Rami" />
+    <link rel="canonical" href="https://tappascore.vercel.app/how-to-use/" />
+    <link rel="icon" type="image/png" href="/icons/favicon.png" />
+    <meta name="theme-color" content="#0B0B0B" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="TappaScore" />
+    <meta property="og:title" content="How to Use TappaScore – Step-by-Step Cricket Scoring Guide" />
+    <meta property="og:description" content="A practical walkthrough of setting up teams, recording balls, handling undo/edits, and sharing live cricket scores in TappaScore." />
+    <meta property="og:url" content="https://tappascore.vercel.app/how-to-use/" />
+    <meta property="og:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="How to Use TappaScore – Step-by-Step Cricket Scoring Guide" />
+    <meta name="twitter:description" content="A practical walkthrough of setting up teams, recording balls, handling undo/edits, and sharing live cricket scores in TappaScore." />
+    <meta name="twitter:image" content="https://tappascore.vercel.app/icons/tappascore-512.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      body { margin: 0; background: #0B0B0B; color: #F5F5F0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
+      a { color: #00E676; text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      header { position: sticky; top: 0; z-index: 20; background: rgba(11,11,11,0.96); border-bottom: 1px solid #1F1F1F; }
+      .header-inner { max-width: 960px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { display: flex; align-items: center; gap: 10px; color: #F5F5F0; font-family: 'Outfit', sans-serif; font-weight: 900; font-size: 1.125rem; letter-spacing: 0.02em; }
+      .brand:hover { text-decoration: none; }
+      .brand img { width: 34px; height: 34px; border-radius: 4px; border: 1px solid #292929; }
+      .brand span { color: #00E676; }
+      .back-btn { font-size: 0.85rem; font-weight: 600; padding: 7px 14px; border: 1px solid #292929; border-radius: 6px; color: #F5F5F0; background: #141414; white-space: nowrap; }
+      .back-btn:hover { border-color: #00E676; color: #00E676; text-decoration: none; }
+      main { flex: 1; width: 100%; max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+      .eyebrow { color: #00E676; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; margin-bottom: 8px; }
+      h1 { font-family: 'Outfit', sans-serif; font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.15; margin: 0 0 16px; font-weight: 800; }
+      h2 { font-family: 'Outfit', sans-serif; font-size: 1.35rem; margin: 32px 0 10px; color: #FFFFFF; border-left: 3px solid #00E676; padding-left: 12px; }
+      p { color: #D4D4D8; margin: 0 0 16px; }
+      ul, ol { color: #D4D4D8; padding-left: 22px; margin: 0 0 18px; }
+      li { margin-bottom: 8px; }
+      .step { background: #111111; border: 1px solid #242424; border-radius: 10px; padding: 18px 22px; margin: 16px 0; }
+      .step-label { font-family: 'Outfit', sans-serif; color: #00E676; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 4px; }
+      .step h3 { font-family: 'Outfit', sans-serif; margin: 0 0 8px; font-size: 1.15rem; color: #FFFFFF; }
+      .step p:last-child, .step ul:last-child { margin-bottom: 0; }
+      .cta { display: inline-block; margin-top: 12px; background: #00E676; color: #0B0B0B; font-weight: 800; padding: 11px 20px; border-radius: 6px; font-size: 0.95rem; }
+      .cta:hover { background: #00c865; text-decoration: none; }
+      footer { border-top: 1px solid #1F1F1F; background: #0B0B0B; padding: 24px 20px; text-align: center; font-size: 0.82rem; color: #9CA3AF; }
+      .footer-inner { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+      .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+      .footer-links a { color: #9CA3AF; }
+      .footer-links a:hover { color: #00E676; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <a href="/" class="brand">
+          <img src="/icons/tappascore-192.png" alt="TappaScore logo" />
+          TAPPA<span>SCORE</span>
+        </a>
+        <a href="/" class="back-btn">Open Scorer</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="eyebrow">User Guide</div>
+      <h1>How to Use TappaScore</h1>
+      <p>
+        TappaScore runs right in your browser with no sign-up required. Follow these steps to set up a cricket match, score every delivery cleanly, and share live scores with teammates.
+      </p>
+
+      <div class="step">
+        <div class="step-label">Step 1</div>
+        <h3>Open New Match &amp; Configure Teams</h3>
+        <p>From the Dashboard, click <strong>Create New Match</strong> (or <strong>New Match</strong> in the navigation bar).</p>
+        <ul>
+          <li>Give the match a clear name (for example, <em>Sunday Morning Ground Match</em>).</li>
+          <li>Choose the format: <strong>T5</strong> (5 overs), <strong>T10</strong> (10 overs), <strong>T20</strong> (20 overs), or <strong>Custom</strong> overs.</li>
+          <li>Edit Team A and Team B names, add or remove players, update optional jersey numbers, and pick captains.</li>
+          <li>Select the <strong>toss winner</strong> and whether they chose to <strong>bat</strong> or <strong>bowl</strong> first.</li>
+        </ul>
+        <p>Playing a rematch with the same squads? Use <strong>Repeat Match</strong> to prefill teams and settings from a previous match in your Archive.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-label">Step 2</div>
+        <h3>Record Deliveries Ball-by-Ball</h3>
+        <p>Once the match starts, you land in the <strong>Live Scoring</strong> console. Select your opening batters and bowler when prompted, then tap buttons as each ball is bowled:</p>
+        <ul>
+          <li><strong>Normal runs:</strong> Tap <code>0</code>, <code>1</code>, <code>2</code>, <code>3</code>, <code>4</code>, or <code>6</code>.</li>
+          <li><strong>Extras:</strong> Use the quick extra controls or open <strong>More Extras</strong> for combinations such as a No-Ball plus boundary or a Wide plus extra runs.</li>
+          <li><strong>Wickets:</strong> Tap <strong>Wicket</strong> to pick the dismissal type (bowled, caught, LBW, stumped, run out, hit wicket, or retired) and select any fielder involved.</li>
+        </ul>
+        <p>Totals, legal ball counts, overs, current run rate, and over-by-over trackers update automatically from the delivery log.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-label">Step 3</div>
+        <h3>Fix Mistakes Safely (Undo &amp; Ball History)</h3>
+        <p>
+          If you tap the wrong button, use <strong>Undo</strong> to roll back the latest delivery. You can keep a confirmation dialog turned on under <strong>Settings → Confirm Before Undo</strong> so accidental taps never wipe out a delivery. For older deliveries, open <strong>Ball History</strong> to inspect and edit individual balls.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-label">Step 4</div>
+        <h3>Share a Live Match Link</h3>
+        <p>
+          TappaScore generates a shareable public link (using the match’s share ID) so spectators can watch in read-only mode. Open <strong>Live Score</strong> in the navigation bar to paste any TappaScore live match link or match ID and follow the match in real time.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step-label">Step 5</div>
+        <h3>Review Scorecards, Summary &amp; Archive</h3>
+        <ul>
+          <li><strong>Scoreboard:</strong> View batting and bowling tables for the active match, including runs, balls faced, fours, sixes, strike rate, overs, maidens, wickets, and economy rate.</li>
+          <li><strong>Match Summary:</strong> When a match finishes, review the winner, win margin, and complete scorecards. Visitors can also leave optional feedback in the reviews section.</li>
+          <li><strong>Archive:</strong> Search saved matches, filter by All, Wins, or Live, resume an unfinished match, start a Repeat Match, or delete old entries.</li>
+        </ul>
+      </div>
+
+      <h2>Tips for Match Day</h2>
+      <ul>
+        <li><strong>Install the app:</strong> Add TappaScore to your phone’s home screen when prompted so it opens quickly like a native app.</li>
+        <li><strong>Sound effects:</strong> Toggle stadium audio cues on or off inside <strong>Settings</strong>.</li>
+        <li><strong>Avoid personal data:</strong> Use first names or team nicknames when setting up matches, since synced match links are publicly viewable to anyone who has the link.</li>
+      </ul>
+
+      <p>
+        Need a refresher on cricket rules and formulas? Visit our <a href="/cricket-scoring-guide/">Cricket Scoring Guide</a> or check the <a href="/faq/">FAQ</a>.
+      </p>
+
+      <a href="/" class="cta">Open TappaScore Now</a>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/how-to-use/">How to Use</a>
+          <a href="/cricket-scoring-guide/">Scoring Guide</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/privacy-policy/">Privacy Policy</a>
+          <a href="/terms/">Terms</a>
+          <a href="/disclaimer/">Disclaimer</a>
+        </div>
+        <div>© 2026 TappaScore • Created by Parthik Rami</div>
+      </div>
+    </footer>
+  </body>
+</html>
